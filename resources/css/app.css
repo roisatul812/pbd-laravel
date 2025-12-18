@@ -1,0 +1,123 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  /* Card umum Sakura Art */
+  .sac-card {
+    @apply bg-white/80 border border-pink-200 shadow-xl rounded-3xl overflow-hidden;
+  }
+
+  .sac-card-header {
+    @apply px-8 py-6 border-b border-pink-100 flex items-center justify-between gap-4;
+  }
+
+  .sac-card-title {
+    @apply text-xl font-semibold text-pink-800;
+  }
+
+  .sac-card-subtitle {
+    @apply text-sm text-pink-600 mt-1;
+  }
+
+  .sac-card-body {
+    @apply px-8 py-6 space-y-4;
+  }
+
+  .sac-primary-btn {
+    @apply inline-flex items-center px-4 py-2 rounded-full text-sm font-semibold
+           bg-pink-500 text-white shadow-md hover:bg-pink-600 transition;
+  }
+
+.sac-secondary-btn {
+    @apply inline-flex items-center px-4 py-2 rounded-full text-sm font-semibold
+           bg-gray-200 text-gray-700 hover:bg-gray-300 transition;
+}
+
+  /* Tabel global */
+  @layer components {
+  /* Card umum Sakura Art */
+  .sac-card {
+    @apply bg-white/80 border border-pink-200 shadow-xl rounded-3xl overflow-hidden;
+  }
+
+  .sac-card-header {
+    @apply px-8 py-6 border-b border-pink-100 flex items-center justify-between gap-4;
+  }
+
+  .sac-card-title {
+    @apply text-xl font-semibold text-pink-800;
+  }
+
+  .sac-card-subtitle {
+    @apply text-sm text-pink-600 mt-1;
+  }
+
+  .sac-card-body {
+    @apply px-8 py-6 space-y-4;
+  }
+
+  .sac-primary-btn {
+    @apply inline-flex items-center px-4 py-2 rounded-full text-sm font-semibold
+           bg-pink-500 text-white shadow-md hover:bg-pink-600 transition;
+  }
+
+  /* Tabel global – glassmorphism + shadow (layer di atas card) */
+  .sac-table-wrapper {
+    @apply overflow-x-auto mt-4
+           bg-white/70 backdrop-blur-sm
+           rounded-3xl border border-pink-100
+           shadow-[0_18px_45px_rgba(244,114,182,0.32)];
+  }
+
+  .sac-table {
+    @apply w-full border-collapse text-sm text-pink-900;
+  }
+
+  .sac-table-head-row {
+    @apply bg-pink-200 text-pink-900;
+  }
+
+  .sac-th {
+    @apply px-4 py-3 text-left;
+  }
+
+  .sac-th-left-rounded {
+    @apply rounded-tl-2xl;
+  }
+
+  .sac-th-right-rounded {
+    @apply rounded-tr-2xl;
+  }
+
+  .sac-td {
+    @apply px-4 py-3 align-top;
+  }
+
+  .sac-tr {
+    @apply border-b border-pink-100 last:border-0 hover:bg-pink-50/100 transition;
+  }
+
+  .sac-badge-aktif {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold
+           bg-green-100 text-green-700;
+  }
+
+  .sac-badge-nonaktif {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold
+           bg-gray-100 text-gray-600;
+  }
+
+  .sac-btn-pill {
+    @apply text-xs font-semibold px-3 py-1 rounded-full;
+  }
+
+  .sac-btn-edit {
+    @apply sac-btn-pill bg-pink-100 text-pink-700 hover:bg-pink-200;
+  }
+
+  .sac-btn-delete {
+    @apply sac-btn-pill bg-red-100 text-red-700 hover:bg-red-200;
+  }
+}
+}
